@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "telecom-bigdata-analytics"
+  },
+  "targets": {
+    "telecom-bigdata-analytics": {
+      "hosting": {
+        "heart-risk-classifier": [
+          "heart-risk-classifier"
+        ]
+      }
+    }
+  }
+}
