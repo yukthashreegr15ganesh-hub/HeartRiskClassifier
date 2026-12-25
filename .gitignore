@@ -17,8 +17,10 @@ build/
 # Environment variables
 .env
 .env.local
+.env.production
 backend/.env
 frontend/.env
+frontend/.env.production
 
 # Node / Frontend
 frontend/node_modules/
