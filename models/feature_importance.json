@@ -1,0 +1,312 @@
+{
+  "model_key": "logistic_regression",
+  "model_display_name": "Logistic Regression",
+  "causation_notice": "Feature importance and permutation scores reflect statistical associations inside this small historical dataset (n=303) and do NOT establish clinical causation.",
+  "global_importance": [
+    {
+      "feature": "cp",
+      "display_name": "Chest Pain Type (cp)",
+      "importance": 0.216711,
+      "signed_sum": 0.000207,
+      "method": "standardized_logistic_coefficients"
+    },
+    {
+      "feature": "thal",
+      "display_name": "Thalassemia Stress Result (thal)",
+      "importance": 0.172884,
+      "signed_sum": 0.000207,
+      "method": "standardized_logistic_coefficients"
+    },
+    {
+      "feature": "sex",
+      "display_name": "Sex (1=Male, 0=Female)",
+      "importance": 0.122519,
+      "signed_sum": 1.057916,
+      "method": "standardized_logistic_coefficients"
+    },
+    {
+      "feature": "slope",
+      "display_name": "Peak Exercise ST Slope (slope)",
+      "importance": 0.117778,
+      "signed_sum": 0.000207,
+      "method": "standardized_logistic_coefficients"
+    },
+    {
+      "feature": "ca",
+      "display_name": "Major Vessels Colored (ca)",
+      "importance": 0.117376,
+      "signed_sum": 1.013505,
+      "method": "standardized_logistic_coefficients"
+    },
+    {
+      "feature": "exang",
+      "display_name": "Exercise Induced Angina (exang)",
+      "importance": 0.059547,
+      "signed_sum": 0.514171,
+      "method": "standardized_logistic_coefficients"
+    },
+    {
+      "feature": "restecg",
+      "display_name": "Resting ECG (restecg)",
+      "importance": 0.050185,
+      "signed_sum": 0.000207,
+      "method": "standardized_logistic_coefficients"
+    },
+    {
+      "feature": "thalach",
+      "display_name": "Max Heart Rate Achieved (thalach)",
+      "importance": 0.040637,
+      "signed_sum": -0.350892,
+      "method": "standardized_logistic_coefficients"
+    },
+    {
+      "feature": "trestbps",
+      "display_name": "Resting Blood Pressure (trestbps)",
+      "importance": 0.033237,
+      "signed_sum": 0.286996,
+      "method": "standardized_logistic_coefficients"
+    },
+    {
+      "feature": "oldpeak",
+      "display_name": "ST Depression (oldpeak)",
+      "importance": 0.025065,
+      "signed_sum": 0.216426,
+      "method": "standardized_logistic_coefficients"
+    },
+    {
+      "feature": "chol",
+      "display_name": "Serum Cholesterol (chol)",
+      "importance": 0.01756,
+      "signed_sum": 0.151626,
+      "method": "standardized_logistic_coefficients"
+    },
+    {
+      "feature": "fbs",
+      "display_name": "Fasting Blood Sugar > 120 (fbs)",
+      "importance": 0.017075,
+      "signed_sum": -0.147441,
+      "method": "standardized_logistic_coefficients"
+    },
+    {
+      "feature": "age",
+      "display_name": "Age (years)",
+      "importance": 0.009426,
+      "signed_sum": -0.081393,
+      "method": "standardized_logistic_coefficients"
+    }
+  ],
+  "permutation_importance": [
+    {
+      "feature": "ca",
+      "display_name": "Major Vessels Colored (ca)",
+      "importance_mean": 0.089899,
+      "importance_std": 0.033276
+    },
+    {
+      "feature": "cp",
+      "display_name": "Chest Pain Type (cp)",
+      "importance_mean": 0.0329,
+      "importance_std": 0.011601
+    },
+    {
+      "feature": "thal",
+      "display_name": "Thalassemia Stress Result (thal)",
+      "importance_mean": 0.013817,
+      "importance_std": 0.009557
+    },
+    {
+      "feature": "slope",
+      "display_name": "Peak Exercise ST Slope (slope)",
+      "importance_mean": 0.013456,
+      "importance_std": 0.007942
+    },
+    {
+      "feature": "oldpeak",
+      "display_name": "ST Depression (oldpeak)",
+      "importance_mean": 0.013095,
+      "importance_std": 0.004509
+    },
+    {
+      "feature": "exang",
+      "display_name": "Exercise Induced Angina (exang)",
+      "importance_mean": 0.011039,
+      "importance_std": 0.003517
+    },
+    {
+      "feature": "thalach",
+      "display_name": "Max Heart Rate Achieved (thalach)",
+      "importance_mean": 0.010642,
+      "importance_std": 0.007086
+    },
+    {
+      "feature": "trestbps",
+      "display_name": "Resting Blood Pressure (trestbps)",
+      "importance_mean": 0.008874,
+      "importance_std": 0.005797
+    },
+    {
+      "feature": "sex",
+      "display_name": "Sex (1=Male, 0=Female)",
+      "importance_mean": 0.004401,
+      "importance_std": 0.008151
+    },
+    {
+      "feature": "age",
+      "display_name": "Age (years)",
+      "importance_mean": 0.003066,
+      "importance_std": 0.001343
+    },
+    {
+      "feature": "restecg",
+      "display_name": "Resting ECG (restecg)",
+      "importance_mean": 0.002056,
+      "importance_std": 0.003886
+    },
+    {
+      "feature": "fbs",
+      "display_name": "Fasting Blood Sugar > 120 (fbs)",
+      "importance_mean": 0.000794,
+      "importance_std": 0.001279
+    },
+    {
+      "feature": "chol",
+      "display_name": "Serum Cholesterol (chol)",
+      "importance_mean": -0.000469,
+      "importance_std": 0.002177
+    }
+  ],
+  "encoded_feature_weights": [
+    {
+      "encoded_feature": "bin__sex",
+      "raw_feature": "sex",
+      "raw_weight": 1.057916,
+      "normalized_importance": 0.122519
+    },
+    {
+      "encoded_feature": "num__ca",
+      "raw_feature": "ca",
+      "raw_weight": 1.013505,
+      "normalized_importance": 0.117376
+    },
+    {
+      "encoded_feature": "cat__cp_4.0",
+      "raw_feature": "cp",
+      "raw_weight": 0.864755,
+      "normalized_importance": 0.100149
+    },
+    {
+      "encoded_feature": "cat__thal_7.0",
+      "raw_feature": "thal",
+      "raw_weight": 0.746504,
+      "normalized_importance": 0.086454
+    },
+    {
+      "encoded_feature": "cat__thal_3.0",
+      "raw_feature": "thal",
+      "raw_weight": -0.606698,
+      "normalized_importance": 0.070263
+    },
+    {
+      "encoded_feature": "bin__exang",
+      "raw_feature": "exang",
+      "raw_weight": 0.514171,
+      "normalized_importance": 0.059547
+    },
+    {
+      "encoded_feature": "cat__slope_2.0",
+      "raw_feature": "slope",
+      "raw_weight": 0.508593,
+      "normalized_importance": 0.058901
+    },
+    {
+      "encoded_feature": "cat__cp_1.0",
+      "raw_feature": "cp",
+      "raw_weight": -0.496205,
+      "normalized_importance": 0.057466
+    },
+    {
+      "encoded_feature": "cat__cp_3.0",
+      "raw_feature": "cp",
+      "raw_weight": -0.439313,
+      "normalized_importance": 0.050877
+    },
+    {
+      "encoded_feature": "cat__slope_1.0",
+      "raw_feature": "slope",
+      "raw_weight": -0.408183,
+      "normalized_importance": 0.047272
+    },
+    {
+      "encoded_feature": "num__thalach",
+      "raw_feature": "thalach",
+      "raw_weight": -0.350892,
+      "normalized_importance": 0.040637
+    },
+    {
+      "encoded_feature": "num__trestbps",
+      "raw_feature": "trestbps",
+      "raw_weight": 0.286996,
+      "normalized_importance": 0.033237
+    },
+    {
+      "encoded_feature": "cat__restecg_2.0",
+      "raw_feature": "restecg",
+      "raw_weight": 0.216769,
+      "normalized_importance": 0.025104
+    },
+    {
+      "encoded_feature": "num__oldpeak",
+      "raw_feature": "oldpeak",
+      "raw_weight": 0.216426,
+      "normalized_importance": 0.025065
+    },
+    {
+      "encoded_feature": "cat__restecg_0.0",
+      "raw_feature": "restecg",
+      "raw_weight": -0.16202,
+      "normalized_importance": 0.018764
+    },
+    {
+      "encoded_feature": "num__chol",
+      "raw_feature": "chol",
+      "raw_weight": 0.151626,
+      "normalized_importance": 0.01756
+    },
+    {
+      "encoded_feature": "bin__fbs",
+      "raw_feature": "fbs",
+      "raw_weight": -0.147441,
+      "normalized_importance": 0.017075
+    },
+    {
+      "encoded_feature": "cat__thal_6.0",
+      "raw_feature": "thal",
+      "raw_weight": -0.139599,
+      "normalized_importance": 0.016167
+    },
+    {
+      "encoded_feature": "cat__slope_3.0",
+      "raw_feature": "slope",
+      "raw_weight": -0.100203,
+      "normalized_importance": 0.011605
+    },
+    {
+      "encoded_feature": "num__age",
+      "raw_feature": "age",
+      "raw_weight": -0.081393,
+      "normalized_importance": 0.009426
+    },
+    {
+      "encoded_feature": "cat__cp_2.0",
+      "raw_feature": "cp",
+      "raw_weight": 0.07097,
+      "normalized_importance": 0.008219
+    },
+    {
+      "encoded_feature": "cat__restecg_1.0",
+      "raw_feature": "restecg",
+      "raw_weight": -0.054541,
+      "normalized_importance": 0.006317
+    }
+  ]
+}

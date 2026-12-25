@@ -1,0 +1,21 @@
+{
+  "dataset_name": "Heart Disease (Cleveland Subset)",
+  "uci_id": 45,
+  "source_url": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+  "doi": "10.24432/C52P4X",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "creators": [
+    "Andras Janosi, M.D. (Hungarian Institute of Cardiology, Budapest)",
+    "William Steinbrunn, M.D. (University Hospital, Zurich, Switzerland)",
+    "Matthias Pfisterer, M.D. (University Hospital, Basel, Switzerland)",
+    "Robert Detrano, M.D., Ph.D. (V.A. Medical Center, Long Beach and Cleveland Clinic Foundation)"
+  ],
+  "download_method": "uci_zip:https://archive.ics.uci.edu/static/public/45/heart+disease.zip",
+  "downloaded_at_utc": "2026-12-25T16:17:00.933209+00:00",
+  "files_sha256": {
+    "cleveland.data": "9278214845d1cf45cdce6404038b232ce23dedaf801709650712f6d145d1b7b7",
+    "heart-disease.names": "ec7ed5aa4ed8321097808f47b836301c2a0c36f3bb09c40b8b43b622363e6b61",
+    "processed.cleveland.data": "a74b7efa387bc9d108d7d0115d831fe9b414b29ae7124f331b622b4efa0427c8"
+  }
+}

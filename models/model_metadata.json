@@ -1,0 +1,62 @@
+{
+  "project_name": "HeartRiskClassifier",
+  "title": "Heart Risk Classification Demo",
+  "selected_model_key": "logistic_regression",
+  "selected_model_name": "Logistic Regression",
+  "best_hyperparameters": {
+    "C": 0.5,
+    "solver": "lbfgs"
+  },
+  "selection_criteria": "Primary: 5-fold Stratified CV ROC-AUC (tie-breaker: CV Macro-F1, Test ROC-AUC)",
+  "random_seed": 42,
+  "trained_at_utc": "2026-12-25T16:24:46.815770+00:00",
+  "artifact_file": "models/heart_risk_pipeline.joblib",
+  "dataset": {
+    "name": "UCI Heart Disease (Cleveland Subset)",
+    "source_url": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+    "license": "CC BY 4.0",
+    "total_records": 303,
+    "train_records": 242,
+    "test_records": 61,
+    "features": [
+      "age",
+      "trestbps",
+      "chol",
+      "thalach",
+      "oldpeak",
+      "ca",
+      "sex",
+      "fbs",
+      "exang",
+      "cp",
+      "restecg",
+      "slope",
+      "thal"
+    ]
+  },
+  "preprocessing": {
+    "numeric_features": [
+      "age",
+      "trestbps",
+      "chol",
+      "thalach",
+      "oldpeak",
+      "ca"
+    ],
+    "numeric_strategy": "SimpleImputer(median) + StandardScaler (fit on train only)",
+    "binary_features": [
+      "sex",
+      "fbs",
+      "exang"
+    ],
+    "binary_strategy": "SimpleImputer(most_frequent) (fit on train only)",
+    "categorical_features": [
+      "cp",
+      "restecg",
+      "slope",
+      "thal"
+    ],
+    "categorical_strategy": "SimpleImputer(most_frequent) + OneHotEncoder(handle_unknown='ignore') (fit on train only)"
+  },
+  "disclaimer": "This application is an educational machine-learning demonstration trained on a small historical public dataset. It is not a medical device, diagnostic tool, or substitute for professional medical advice. Predictions must not be used to make healthcare decisions."
+}

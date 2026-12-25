@@ -1,0 +1,366 @@
+{
+  "selected_model": "logistic_regression",
+  "selected_model_display_name": "Logistic Regression",
+  "selection_criterion": "Primary: 5-fold Stratified CV ROC-AUC (tie-breaker: CV Macro-F1, Test ROC-AUC)",
+  "split_summary": {
+    "total_records": 303,
+    "train_records": 242,
+    "test_records": 61,
+    "train_positive_rate": 0.4587,
+    "test_positive_rate": 0.459,
+    "random_seed": 42
+  },
+  "models": {
+    "logistic_regression": {
+      "model_key": "logistic_regression",
+      "cv_metrics": {
+        "roc_auc_mean": 0.9079,
+        "roc_auc_std": 0.0165,
+        "f1_macro_mean": 0.8435,
+        "accuracy_mean": 0.8469,
+        "recall_mean": 0.7743,
+        "precision_mean": 0.8864
+      },
+      "test_metrics": {
+        "accuracy": 0.8689,
+        "precision": 0.8125,
+        "recall": 0.9286,
+        "f1_score": 0.8667,
+        "f1_macro": 0.8688,
+        "roc_auc": 0.96
+      },
+      "confusion_matrix": [
+        [
+          27,
+          6
+        ],
+        [
+          2,
+          26
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9310344827586207,
+          "recall": 0.8181818181818182,
+          "f1-score": 0.8709677419354839,
+          "support": 33.0
+        },
+        "1": {
+          "precision": 0.8125,
+          "recall": 0.9285714285714286,
+          "f1-score": 0.8666666666666667,
+          "support": 28.0
+        },
+        "accuracy": 0.8688524590163934,
+        "macro avg": {
+          "precision": 0.8717672413793103,
+          "recall": 0.8733766233766234,
+          "f1-score": 0.8688172043010753,
+          "support": 61.0
+        },
+        "weighted avg": {
+          "precision": 0.8766252119841718,
+          "recall": 0.8688524590163934,
+          "f1-score": 0.8689934778776661,
+          "support": 61.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n           0       0.93      0.82      0.87        33\n           1       0.81      0.93      0.87        28\n\n    accuracy                           0.87        61\n   macro avg       0.87      0.87      0.87        61\nweighted avg       0.88      0.87      0.87        61\n",
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0303,
+          0.0303,
+          0.1212,
+          0.1212,
+          0.1818,
+          0.1818,
+          0.303,
+          0.303,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.0357,
+          0.2857,
+          0.2857,
+          0.8929,
+          0.8929,
+          0.9286,
+          0.9286,
+          0.9643,
+          0.9643,
+          1.0,
+          1.0
+        ],
+        "thresholds": [
+          null,
+          0.9969,
+          0.9706,
+          0.965,
+          0.7245,
+          0.6008,
+          0.5579,
+          0.5143,
+          0.4419,
+          0.353,
+          0.2749,
+          0.024
+        ]
+      },
+      "display_name": "Logistic Regression",
+      "best_params": {
+        "C": 0.5,
+        "solver": "lbfgs"
+      }
+    },
+    "random_forest": {
+      "model_key": "random_forest",
+      "cv_metrics": {
+        "roc_auc_mean": 0.9026,
+        "roc_auc_std": 0.0255,
+        "f1_macro_mean": 0.8401,
+        "accuracy_mean": 0.8428,
+        "recall_mean": 0.8008,
+        "precision_mean": 0.8514
+      },
+      "test_metrics": {
+        "accuracy": 0.8852,
+        "precision": 0.8387,
+        "recall": 0.9286,
+        "f1_score": 0.8814,
+        "f1_macro": 0.8851,
+        "roc_auc": 0.9513
+      },
+      "confusion_matrix": [
+        [
+          28,
+          5
+        ],
+        [
+          2,
+          26
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9333333333333333,
+          "recall": 0.8484848484848485,
+          "f1-score": 0.8888888888888888,
+          "support": 33.0
+        },
+        "1": {
+          "precision": 0.8387096774193549,
+          "recall": 0.9285714285714286,
+          "f1-score": 0.8813559322033898,
+          "support": 28.0
+        },
+        "accuracy": 0.8852459016393442,
+        "macro avg": {
+          "precision": 0.886021505376344,
+          "recall": 0.8885281385281385,
+          "f1-score": 0.8851224105461393,
+          "support": 61.0
+        },
+        "weighted avg": {
+          "precision": 0.8898995240613432,
+          "recall": 0.8852459016393442,
+          "f1-score": 0.8854311382791517,
+          "support": 61.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n           0       0.93      0.85      0.89        33\n           1       0.84      0.93      0.88        28\n\n    accuracy                           0.89        61\n   macro avg       0.89      0.89      0.89        61\nweighted avg       0.89      0.89      0.89        61\n",
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0303,
+          0.0303,
+          0.0606,
+          0.0606,
+          0.0909,
+          0.0909,
+          0.2424,
+          0.2424,
+          0.3636,
+          0.3636,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.0357,
+          0.3929,
+          0.3929,
+          0.6786,
+          0.6786,
+          0.8214,
+          0.8214,
+          0.9286,
+          0.9286,
+          0.9643,
+          0.9643,
+          1.0,
+          1.0
+        ],
+        "thresholds": [
+          null,
+          0.9803,
+          0.8122,
+          0.7776,
+          0.6489,
+          0.6457,
+          0.6054,
+          0.5486,
+          0.5256,
+          0.4404,
+          0.4401,
+          0.314,
+          0.3047,
+          0.056
+        ]
+      },
+      "display_name": "Random Forest Classifier",
+      "best_params": {
+        "max_depth": 8,
+        "min_samples_leaf": 6,
+        "n_estimators": 200
+      }
+    },
+    "gradient_boosting": {
+      "model_key": "gradient_boosting",
+      "cv_metrics": {
+        "roc_auc_mean": 0.8853,
+        "roc_auc_std": 0.0232,
+        "f1_macro_mean": 0.8142,
+        "accuracy_mean": 0.8179,
+        "recall_mean": 0.7644,
+        "precision_mean": 0.8355
+      },
+      "test_metrics": {
+        "accuracy": 0.8689,
+        "precision": 0.8333,
+        "recall": 0.8929,
+        "f1_score": 0.8621,
+        "f1_macro": 0.8685,
+        "roc_auc": 0.9481
+      },
+      "confusion_matrix": [
+        [
+          28,
+          5
+        ],
+        [
+          3,
+          25
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9032258064516129,
+          "recall": 0.8484848484848485,
+          "f1-score": 0.875,
+          "support": 33.0
+        },
+        "1": {
+          "precision": 0.8333333333333334,
+          "recall": 0.8928571428571429,
+          "f1-score": 0.8620689655172413,
+          "support": 28.0
+        },
+        "accuracy": 0.8688524590163934,
+        "macro avg": {
+          "precision": 0.8682795698924731,
+          "recall": 0.8706709956709957,
+          "f1-score": 0.8685344827586207,
+          "support": 61.0
+        },
+        "weighted avg": {
+          "precision": 0.8711440155120748,
+          "recall": 0.8688524590163934,
+          "f1-score": 0.8690644431882419,
+          "support": 61.0
+        }
+      },
+      "classification_report_text": "              precision    recall  f1-score   support\n\n           0       0.90      0.85      0.88        33\n           1       0.83      0.89      0.86        28\n\n    accuracy                           0.87        61\n   macro avg       0.87      0.87      0.87        61\nweighted avg       0.87      0.87      0.87        61\n",
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0303,
+          0.0303,
+          0.0606,
+          0.0606,
+          0.0909,
+          0.0909,
+          0.1212,
+          0.1212,
+          0.1515,
+          0.1515,
+          0.2727,
+          0.2727,
+          0.4242,
+          0.4242,
+          0.9091,
+          0.9697,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.0714,
+          0.5,
+          0.5,
+          0.7143,
+          0.7143,
+          0.7857,
+          0.7857,
+          0.8571,
+          0.8571,
+          0.8929,
+          0.8929,
+          0.9286,
+          0.9286,
+          0.9643,
+          0.9643,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "thresholds": [
+          null,
+          0.8617,
+          0.7873,
+          0.7772,
+          0.6853,
+          0.6602,
+          0.6356,
+          0.6344,
+          0.5971,
+          0.5746,
+          0.5499,
+          0.5067,
+          0.4993,
+          0.3436,
+          0.3373,
+          0.3157,
+          0.2849,
+          0.1487,
+          0.1449,
+          0.1383
+        ]
+      },
+      "display_name": "Gradient Boosting Classifier",
+      "best_params": {
+        "learning_rate": 0.03,
+        "max_depth": 3,
+        "n_estimators": 50,
+        "subsample": 0.8
+      }
+    }
+  }
+}

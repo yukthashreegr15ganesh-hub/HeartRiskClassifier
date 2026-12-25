@@ -1,0 +1,202 @@
+{
+  "dataset": {
+    "name": "UCI Heart Disease (Cleveland Subset)",
+    "source_url": "https://archive.ics.uci.edu/dataset/45/heart+disease",
+    "license": "CC BY 4.0",
+    "records": 303,
+    "features": 13,
+    "continuous_features": [
+      "age",
+      "trestbps",
+      "chol",
+      "thalach",
+      "oldpeak"
+    ],
+    "categorical_features": [
+      "sex",
+      "cp",
+      "fbs",
+      "restecg",
+      "exang",
+      "slope",
+      "ca",
+      "thal"
+    ]
+  },
+  "validation": {
+    "total_records": 303,
+    "feature_count": 13,
+    "missing_values_by_column": {
+      "age": 0,
+      "sex": 0,
+      "cp": 0,
+      "trestbps": 0,
+      "chol": 0,
+      "fbs": 0,
+      "restecg": 0,
+      "thalach": 0,
+      "exang": 0,
+      "oldpeak": 0,
+      "slope": 0,
+      "ca": 4,
+      "thal": 2,
+      "num": 0
+    },
+    "total_missing_cells": 6,
+    "rows_with_missing_values": 6,
+    "missing_row_indices": [
+      87,
+      166,
+      192,
+      266,
+      287,
+      302
+    ],
+    "exact_duplicate_rows": 0,
+    "feature_duplicate_rows": 0,
+    "range_violations": {
+      "age": 0,
+      "trestbps": 0,
+      "chol": 0,
+      "thalach": 0,
+      "oldpeak": 0,
+      "sex": 0,
+      "cp": 0,
+      "fbs": 0,
+      "restecg": 0,
+      "exang": 0,
+      "slope": 0,
+      "ca": 0,
+      "thal": 0
+    },
+    "validation_passed": true
+  },
+  "missing_value_strategy": {
+    "observation": "6 missing values total: 4 in 'ca' and 2 in 'thal' across 6 distinct records (1.98% of rows).",
+    "strategy": "Missing values are preserved as NaN in cleveland_clean.csv and imputed strictly inside scikit-learn ColumnTransformer pipelines fitted only on training folds (most_frequent for categorical features, median for continuous features) to prevent data leakage."
+  },
+  "target_distribution": {
+    "original_num_0_to_4": {
+      "0": 164,
+      "1": 55,
+      "2": 36,
+      "3": 35,
+      "4": 13
+    },
+    "binary_target": {
+      "0_no_disease_indicator": 164,
+      "1_disease_indicator_present": 139
+    },
+    "positive_class_rate": 0.4587
+  },
+  "continuous_feature_stats": {
+    "age": {
+      "count": 303,
+      "mean": 54.439,
+      "std": 9.039,
+      "min": 29.0,
+      "q25": 48.0,
+      "median": 56.0,
+      "q75": 61.0,
+      "max": 77.0
+    },
+    "trestbps": {
+      "count": 303,
+      "mean": 131.69,
+      "std": 17.6,
+      "min": 94.0,
+      "q25": 120.0,
+      "median": 130.0,
+      "q75": 140.0,
+      "max": 200.0
+    },
+    "chol": {
+      "count": 303,
+      "mean": 246.693,
+      "std": 51.777,
+      "min": 126.0,
+      "q25": 211.0,
+      "median": 241.0,
+      "q75": 275.0,
+      "max": 564.0
+    },
+    "thalach": {
+      "count": 303,
+      "mean": 149.607,
+      "std": 22.875,
+      "min": 71.0,
+      "q25": 133.5,
+      "median": 153.0,
+      "q75": 166.0,
+      "max": 202.0
+    },
+    "oldpeak": {
+      "count": 303,
+      "mean": 1.04,
+      "std": 1.161,
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.8,
+      "q75": 1.6,
+      "max": 6.2
+    }
+  },
+  "categorical_feature_counts": {
+    "sex": {
+      "1": 206,
+      "0": 97
+    },
+    "cp": {
+      "4": 144,
+      "3": 86,
+      "2": 50,
+      "1": 23
+    },
+    "fbs": {
+      "0": 258,
+      "1": 45
+    },
+    "restecg": {
+      "0": 151,
+      "2": 148,
+      "1": 4
+    },
+    "exang": {
+      "0": 204,
+      "1": 99
+    },
+    "slope": {
+      "1": 142,
+      "2": 140,
+      "3": 21
+    },
+    "ca": {
+      "0": 176,
+      "1": 65,
+      "2": 38,
+      "3": 20,
+      "missing": 4
+    },
+    "thal": {
+      "3": 166,
+      "7": 117,
+      "6": 18,
+      "missing": 2
+    }
+  },
+  "pearson_correlation_with_target": {
+    "thal": 0.5257,
+    "ca": 0.4604,
+    "exang": 0.4319,
+    "oldpeak": 0.4245,
+    "thalach": -0.4172,
+    "cp": 0.4144,
+    "slope": 0.3392,
+    "sex": 0.2768,
+    "age": 0.2231,
+    "restecg": 0.1692,
+    "trestbps": 0.1508,
+    "chol": 0.0852,
+    "fbs": 0.0253
+  }
+}
